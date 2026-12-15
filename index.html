@@ -16,8 +16,8 @@
 <script defer src="pwa-install.js"></script>
 <!-- 🔥 Firebase 실시간 동기화 — 앱보다 먼저 실행되어 localStorage 저장을 감시합니다 -->
 <link rel="stylesheet" href="firebase-sync.css">
-<script src="firebase-sync.js?v=61"></script>
-<script src="firebase-sync-ui.js?v=61"></script>
+<script src="firebase-sync.js?v=62"></script>
+<script src="firebase-sync-ui.js?v=62"></script>
 <title>경희대MTA태권도 · 출석 알림</title>
 <script>
   window.__xlsxLoadFailed = false;
@@ -485,7 +485,7 @@
   /* v47 — 입관 전 · 휴관 기간 칸 */
   .tu-free{font-size:11.5px; font-weight:800; color:#7b869c; white-space:nowrap}
   .chip.tub-free{background:#eef1f6; color:#66748c; font-size:10px; padding:2px 7px; margin-left:1px}
-  .tu-tablewrap > table.tub{min-width:1084px}
+  .tu-tablewrap > table.tub{min-width:1160px}
   .empty-row td{text-align:center; color:#9aa4b5; padding:22px; font-weight:600}
 
   .field{margin-bottom:11px}
@@ -851,10 +851,12 @@
   .tu-mbtn{border:1px solid #e3e8f2; background:#f8fafd; color:#5b6b85; font-weight:800; font-size:10.5px; padding:5px 7px; border-radius:9px; cursor:pointer; white-space:nowrap; line-height:1.2}
   .tu-mbtn:hover{background:#eef4ff; border-color:#c6d5ef}
   .tu-mbtn.on{background:var(--mint); border-color:var(--mint); color:#fff; box-shadow:0 1px 4px rgba(18,184,134,.28)}
+  /* v62 — 원생별 「📅 1년」 조회 버튼을 이름 칸에서 오른쪽 버튼 칸으로 옮겼다 */
   .tu-act{white-space:nowrap}
-  .tu-act .btn{margin-right:3px}
-  .tu-year-btn{margin-left:4px; background:#f4f7fd; border:1px solid #dde4f0; color:#5b6b85; font-weight:800; font-size:9.5px; padding:1px 5px; border-radius:7px; cursor:pointer; white-space:nowrap; line-height:1.35; vertical-align:1px}
-  .tu-year-btn:hover{background:#eef4ff; border-color:#c6d5ef; color:#1d4ed8}
+  .tu-act .btn{margin-right:4px; vertical-align:middle}
+  .tu-act .btn:last-child{margin-right:0}
+  .btn-year{background:#f4f7fd; border-color:#dde4f0; color:#3f4f6b}
+  .btn-year:hover{background:#eef4ff; border-color:#c6d5ef; color:#1d4ed8}
   table.tub .tub-paused{font-size:10px; padding:2px 7px; margin-left:1px}
   /* 📅 원생별 1년 납부 조회 */
   .sy-bar{display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:9px}
@@ -1683,7 +1685,7 @@
 
     <div class="gate-msg" id="gate-msg" style="display:none"></div>
     <div class="gate-note" id="gate-note" style="display:none"></div>
-    <div class="gate-ver">v61 · 2026-12-15 · Spark 무료 요금제</div>
+    <div class="gate-ver">v62 · 2026-12-15 · Spark 무료 요금제</div>
   </div>
 </div>
 
@@ -2732,7 +2734,7 @@ setTimeout(function () {
                     <th style="width:134px">납부일</th>
                     <th style="width:196px">결제 수단</th>
                     <th>메모</th>
-                    <th style="width:158px"></th>
+                    <th style="width:206px"></th>
                   </tr>
                 </thead>
                 <tbody id="tu-table"></tbody>
@@ -2741,7 +2743,7 @@ setTimeout(function () {
             <div class="panel-body" style="border-top:1px solid #eef1f6">
               <div class="help" style="margin-top:0">
                 <b>결제 수단을 누르면 바로 완납</b>으로 처리되고 납부일이 오늘로 찍힙니다. 이미 완납된 관원은 누른 수단으로 바뀌기만 해요.
-                칸에서 금액·납부일·메모를 직접 고칠 수 있고, <b>원비 날짜</b> 칸에서 매달 원비 내는 날(1~31일)을 바로 바꾸면 <b>🥋 원생 관리</b>에도 함께 저장됩니다(이미 찍힌 납부일·납부 상태는 건드리지 않아요). <b>✅ 완납</b>으로 미납↔완납을 오갈 수 있습니다(미납으로 되돌리면 납부일·수단이 지워집니다).
+                칸에서 금액·납부일·메모를 직접 고칠 수 있고, <b>원비 날짜</b> 칸에서 매달 원비 내는 날(1~31일)을 바로 바꾸면 <b>🥋 원생 관리</b>에도 함께 저장됩니다(이미 찍힌 납부일·납부 상태는 건드리지 않아요). <b>✅ 완납</b>으로 미납↔완납을 오갈 수 있습니다(미납으로 되돌리면 납부일·수단이 지워집니다). 오른쪽 끝 <b>📅 1년</b>을 누르면 그 원생의 1년 납부 기록을 한 창에서 볼 수 있습니다.
                 <b>차감</b> 칸에 금액과 사유(예: 결석 2회, 이월 정산)를 적으면 <b>실 청구액 = 기본 원비 − 차감</b>으로 바로 다시 계산되고, 위 요약·수납 리포트·CSV까지 함께 바뀝니다.<br>
                 <b>면제·휴원</b>은 예상 원비·수납률 계산에서 빠집니다.<br>
                 위 <b>수단별 집계</b>는 부서 필터·검색 기준이고, 수단 칩을 누르면 그 수단으로 낸 관원만 표에 남습니다(다시 누르면 해제).
@@ -10700,8 +10702,7 @@ setTimeout(function () {
           (st === 'pausedMonth' ? '<span class="chip tub-free" title="휴관 기간의 달 — 원비 대상이 아니에요. 복관일이 속한 달부터 다시 매깁니다">휴관 기간</span>' : '') +
           '<span class="belt-badge tub-belt">' + beltSwatchHtml(s.belt) + esc(s.belt || '미지정') + '</span></div>' +
           '<div class="sub">' + esc(studentLabel(s)) + (grade ? ' · ' + esc(grade) : '') + siblingBadge(s) +
-          (st === 'before' ? ' · 첫 등록 ' + esc(firstRegOf(s)) : '') +
-          '<button type="button" class="tu-year-btn" data-tyear="' + esc(s.id) + '" title="1년 납부 기록 보기" aria-label="1년 납부 기록 보기">1년</button></div>' +
+          (st === 'before' ? ' · 첫 등록 ' + esc(firstRegOf(s)) : '') + '</div>' +
           (parentNamesText(s) ? '<div class="sub tu-parent" title="원비 입금자명 확인용">' + esc(parentNamesText(s)) + '</div>' : '') +
           '</td>' +
           '<td><select class="input mini tu-tday" data-ttday="' + esc(s.id) + '" aria-label="' + esc(s.name + ' 원비 날짜') + '"' +
@@ -10732,7 +10733,8 @@ setTimeout(function () {
           ' placeholder="메모" data-tmemo="' + esc(s.id) + '" aria-label="' + esc(s.name + ' 메모') + '"></td>' +
           '<td class="tu-act"><button type="button" class="btn btn-sm ' + (st === 'paid' ? 'btn-ghost' : 'btn-primary') + '"' +
           ' data-tpaid="' + esc(s.id) + '" title="미납↔완납 전환">' + (st === 'paid' ? '↩ 미납' : '✅ 완납') + '</button>' +
-          '<button type="button" class="btn btn-sm btn-mint" data-tsms="' + esc(s.id) + '" title="보호자께 원비 문자">💬 문자</button></td>' +
+          '<button type="button" class="btn btn-sm btn-mint" data-tsms="' + esc(s.id) + '" title="보호자께 원비 문자">💬 문자</button>' +
+          '<button type="button" class="btn btn-sm btn-year" data-tyear="' + esc(s.id) + '" title="1년 납부 기록 보기" aria-label="1년 납부 기록 보기">📅 1년</button></td>' +
           '</tr>';
       }, { key: 'tu-table', head: TU_HEAD_ROWS, step: TU_CHUNK_ROWS });
     }
