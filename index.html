@@ -704,8 +704,8 @@
     overflow-y:auto; overflow-x:auto;
     -webkit-overflow-scrolling:touch;
   }
-  #admin-promotion .tablewrap > table.tb > thead > th,
-  #admin-gukgiwon .tablewrap > table.tb > thead > th{
+  #admin-promotion .tablewrap > table.tb > thead > tr > th,
+  #admin-gukgiwon .tablewrap > table.tb > thead > tr > th{
     position:sticky; top:0; z-index:2;
     background:#f8fafd;                 /* 스크롤된 줄이 머리글 뒤로 비치지 않게 불투명 */
     box-shadow:inset 0 -1px 0 #e6ebf4;  /* border-collapse 표에서 사라지는 아래 경계선 대신 */
@@ -1203,8 +1203,8 @@
     .admin-grid{grid-template-columns:1fr 1fr}
     .tablewrap{overflow:visible !important; max-height:none !important}
     /* v61 — 인쇄는 화면 스크롤 창과 무관하게 종이에 전부 펼친다 */
-    #admin-promotion .tablewrap > table.tb > thead > th,
-    #admin-gukgiwon .tablewrap > table.tb > thead > th{position:static; box-shadow:none}
+    #admin-promotion .tablewrap > table.tb > thead > tr > th,
+    #admin-gukgiwon .tablewrap > table.tb > thead > tr > th{position:static; box-shadow:none}
     .rp-print-head{display:block; margin:0 0 10px; font-size:15px; font-weight:900; color:#0d1b3e}
     body{background:#fff}
   }
