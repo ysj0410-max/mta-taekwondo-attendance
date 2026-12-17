@@ -11,7 +11,7 @@
    배포할 때마다 아래 VERSION 값을 올리면 옛 캐시가 정리됩니다.
    ============================================================= */
 
-var VERSION = 'v62-2026-12-15';
+var VERSION = 'v63-2026-12-17';
 var CACHE_NAME = 'mta-taekwondo-' + VERSION;
 var HTML_TIMEOUT_MS = 2000;   /* v46 — 느린 네트워크에서도 2초면 캐시로 넘어간다 */
 
@@ -21,7 +21,7 @@ var APP_SHELL = [
   './index.html',
   './manifest.webmanifest',
   './pwa-install.js',
-  /* Firebase 실시간 동기화 (v60 — 대량 삭제 오탐 수정 · v59 서버 3개월 범위·드라이브 백업 과거 조회) — 스크립트·스타일·보안 규칙을 함께 캐시해 오프라인에서도 열린다 */
+  /* Firebase 실시간 동기화 (v63 — 버건디·도복 화이트 테마 + 주아체, v60 대량 삭제 오탐 수정 · v59 서버 3개월 범위·드라이브 백업 과거 조회) — 스크립트·스타일·보안 규칙을 함께 캐시해 오프라인에서도 열린다 */
   './firebase-sync.js',
   './firebase-sync-ui.js',
   './firebase-sync.css',
