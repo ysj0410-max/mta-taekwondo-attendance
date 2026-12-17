@@ -1994,11 +1994,11 @@ setTimeout(function () {
                     <div class="field"><label>모 전화번호</label><input class="input" id="f-phone" placeholder="010-1234-5678" inputmode="tel" aria-label="모 전화번호"></div>
                   </div>
                   <div class="row2">
-                    <div class="field"><label>모 성함 <span style="font-weight:600;color:#8a94a6">(원비 입금자명 확인)</span></label><input class="input" id="f-mname" maxlength="20" placeholder="예: 허윤정" autocomplete="off" spellcheck="false" aria-label="모 성함"></div>
+                    <div class="field"><label>모 성함 <span style="font-weight:600;color:#9e9792">(원비 입금자명 확인)</span></label><input class="input" id="f-mname" maxlength="20" placeholder="예: 허윤정" autocomplete="off" spellcheck="false" aria-label="모 성함"></div>
                     <div class="field"><label>부 성함</label><input class="input" id="f-fname" maxlength="20" placeholder="예: 고성민" autocomplete="off" spellcheck="false" aria-label="부 성함"></div>
                   </div>
                   <div class="row2">
-                    <div class="field"><label>부 전화번호 <span style="font-weight:600;color:#8a94a6">(없으면 비워 두세요)</span></label><input class="input" id="f-fphone" placeholder="010-5678-1234" inputmode="tel" aria-label="부 전화번호"></div>
+                    <div class="field"><label>부 전화번호 <span style="font-weight:600;color:#9e9792">(없으면 비워 두세요)</span></label><input class="input" id="f-fphone" placeholder="010-5678-1234" inputmode="tel" aria-label="부 전화번호"></div>
                     <div class="field"><label>문자 발송 대상</label>
                       <div class="sms-target" id="sms-target-wrap" role="group" aria-label="문자 발송 대상">
                         <label class="sms-tg-ck on" id="tg-mother-wrap"><input type="checkbox" id="f-sms-mother" checked> <span>모</span></label>
@@ -2006,7 +2006,7 @@ setTimeout(function () {
                       </div>
                     </div>
                   </div>
-                  <div class="field"><label>주소 <span style="font-weight:600;color:#8a94a6">(우편·방문 안내용)</span></label><input class="input" id="f-addr" maxlength="120" placeholder="예: 그린스퀘어 102동 2403호" autocomplete="off" aria-label="주소"></div>
+                  <div class="field"><label>주소 <span style="font-weight:600;color:#9e9792">(우편·방문 안내용)</span></label><input class="input" id="f-addr" maxlength="120" placeholder="예: 그린스퀘어 102동 2403호" autocomplete="off" aria-label="주소"></div>
                   <div class="row3">
                     <div class="field"><label>부서</label>
                       <select class="input" id="f-division">
@@ -2030,25 +2030,25 @@ setTimeout(function () {
                   </div>
                   <div class="row2">
                     <div class="field"><label>첫 등록일</label><input class="input" id="f-firstreg" type="date"></div>
-                    <div class="field"><label>원비 날짜 <span style="font-weight:600;color:#8a94a6">(매달 원비 내는 날 · 원비 관리와 연동)</span></label><select class="input" id="f-tuitiondate"></select></div>
+                    <div class="field"><label>원비 날짜 <span style="font-weight:600;color:#9e9792">(매달 원비 내는 날 · 원비 관리와 연동)</span></label><select class="input" id="f-tuitiondate"></select></div>
                   </div>
                   <div class="row2">
                     <div class="field"><label>급수 (비우면 띠 기준 자동)</label><input class="input" id="f-grade" list="grade-list" placeholder="예: 7급, 품, 단"></div>
                     <div class="field"><label>현재 품·단</label><select class="input" id="f-poomdan"></select></div>
                   </div>
                   <div class="row2">
-                    <div class="field"><label>생년월일 <span style="font-weight:600;color:#8a94a6">(국기원 심사접수용)</span></label><input class="input" id="f-birth" type="date" aria-label="생년월일"></div>
-                    <div class="field"><label>티콘 ID <span style="font-weight:600;color:#8a94a6">(국기원 심사접수용)</span></label><input class="input" id="f-tcon" type="text" maxlength="40" placeholder="예: tkd_minjun" autocomplete="off" spellcheck="false" aria-label="티콘 ID"></div>
+                    <div class="field"><label>생년월일 <span style="font-weight:600;color:#9e9792">(국기원 심사접수용)</span></label><input class="input" id="f-birth" type="date" aria-label="생년월일"></div>
+                    <div class="field"><label>티콘 ID <span style="font-weight:600;color:#9e9792">(국기원 심사접수용)</span></label><input class="input" id="f-tcon" type="text" maxlength="40" placeholder="예: tkd_minjun" autocomplete="off" spellcheck="false" aria-label="티콘 ID"></div>
                   </div>
                   <div class="tiny-note" style="margin:-2px 0 10px; line-height:1.55">생년월일·티콘 ID는 국기원 심사접수에 쓰는 정보예요. <b>관리자 화면에만</b> 보이고 출석 키오스크·공개 안내에는 표시되지 않습니다.</div>
                   <div class="row2">
-                    <div class="field"><label>바코드 번호 <span style="font-weight:600;color:#8a94a6">(출석 카드 · 원생관리 「번호」)</span></label>
+                    <div class="field"><label>바코드 번호 <span style="font-weight:600;color:#9e9792">(출석 카드 · 원생관리 「번호」)</span></label>
                       <div class="bc-input-row">
                         <input class="input" id="f-barcode" type="text" maxlength="40" placeholder="예: 9879201808" autocomplete="off" spellcheck="false" inputmode="numeric" aria-label="바코드 번호">
                         <button type="button" class="btn btn-sm" id="btn-f-barcode-scan" title="카메라로 출석 카드의 바코드를 읽어 이 칸에 넣습니다">📷 스캔</button>
                       </div>
                     </div>
-                    <div class="field"><label>바코드로 출석 <span style="font-weight:600;color:#8a94a6">(출석 화면 → 📷 바코드)</span></label>
+                    <div class="field"><label>바코드로 출석 <span style="font-weight:600;color:#9e9792">(출석 화면 → 📷 바코드)</span></label>
                       <div class="tiny-note" style="padding:9px 0 0; line-height:1.5">출석 화면 위쪽 <b>📷 바코드</b>를 고르면 카메라가 이 번호를 읽어 등원/하원 처리합니다.</div>
                     </div>
                   </div>
@@ -2074,7 +2074,7 @@ setTimeout(function () {
                     <div class="field"><label>휴관 이력 (읽기 전용)</label><input class="input" id="f-pause-history" type="text" readonly placeholder="휴관 이력이 없습니다"></div>
                   </div>
                   <div class="tiny-note" style="margin:-2px 0 10px; line-height:1.55">원비는 <b>첫 등록일이 속한 달</b>부터 매기고, <b>휴관 기간의 달</b>은 미납으로 잡지 않습니다. 다시 다니기 시작하면 <b>복관일이 속한 달</b>부터 다시 미납·완납을 매깁니다.</div>
-                  <div class="field"><label>특이사항 · 비고 <span style="font-weight:600;color:#8a94a6">(알레르기 · 차량 · 학부모 요청 등)</span></label>
+                  <div class="field"><label>특이사항 · 비고 <span style="font-weight:600;color:#9e9792">(알레르기 · 차량 · 학부모 요청 등)</span></label>
                     <textarea class="input stu-note-input" id="f-note" rows="2" maxlength="200" placeholder="예: 알레르기, 차량 주의사항, 학부모 요청 등" aria-label="특이사항 · 비고"></textarea></div>
                   <div class="tiny-note" style="margin:-2px 0 10px; line-height:1.55">특이사항·비고는 <b>관리자 화면에만</b> 보이고 출석 키오스크·공개 안내·학부모 문자에는 나가지 않습니다. 명단 표에서도 바로 고칠 수 있어요.</div>
                   <datalist id="grade-list"></datalist>
@@ -2615,7 +2615,7 @@ setTimeout(function () {
                 <tbody id="mon-tbody"></tbody>
               </table>
             </div>
-            <div class="panel-body" style="border-top:1px solid #eef1f6">
+            <div class="panel-body" style="border-top:1px solid #f3f2f1">
               <div class="help" style="margin-top:0">
                 칸을 누르면 그 날 출석을 <b>켜고 끌 수 있어요</b>. 키오스크에서 못 찍은 날은 한 번 누르면 <b>주황색 ●</b>로 표시되고, 다시 누르면 지워집니다.
                 등·하원 시각이 있는 기록을 지울 때는 확인을 한 번 묻습니다.<br>
@@ -2765,7 +2765,7 @@ setTimeout(function () {
                 <tbody id="tu-table"></tbody>
               </table>
             </div>
-            <div class="panel-body" style="border-top:1px solid #eef1f6">
+            <div class="panel-body" style="border-top:1px solid #f3f2f1">
               <div class="help" style="margin-top:0">
                 <b>결제 수단을 누르면 바로 완납</b>으로 처리되고 납부일이 오늘로 찍힙니다. 이미 완납된 관원은 누른 수단으로 바뀌기만 해요.
                 칸에서 금액·납부일·메모를 직접 고칠 수 있고, <b>원비 날짜</b> 칸에서 매달 원비 내는 날(1~31일)을 바로 바꾸면 <b>🥋 원생 관리</b>에도 함께 저장됩니다(이미 찍힌 납부일·납부 상태는 건드리지 않아요). <b>✅ 완납</b>으로 미납↔완납을 오갈 수 있습니다(미납으로 되돌리면 납부일·수단이 지워집니다). 오른쪽 끝 <b>📅 1년</b>을 누르면 그 원생의 1년 납부 기록을 한 창에서 볼 수 있습니다.
@@ -2929,7 +2929,7 @@ setTimeout(function () {
                 <tbody id="bs-history"></tbody>
               </table>
             </div>
-            <div class="panel-body" style="border-top:1px solid #eef1f6">
+            <div class="panel-body" style="border-top:1px solid #f3f2f1">
               <div class="help" style="margin-top:0">
                 고른 관원마다 <b>{이름}·{부서}·{수업}·{띠}·{도장명}</b>이 그 관원 정보로 채워져 발송됩니다. 연락처가 없는 관원은 목록에서 <b>번호 없음</b>으로 표시되고 발송 대상에서 빠집니다.<br>
                 단체문자는 도장폰 무료문자 설정(웹훅)을 그대로 쓰고 <b>0.7초 간격으로 한 명씩</b> 나가며, 자동발송이 꺼져 있거나 웹훅이 없으면 로그에 기록되고 각 줄의 <b>📲 문자</b> 버튼으로 직접 보낼 수 있어요.<br>
@@ -3024,7 +3024,7 @@ setTimeout(function () {
                 <span class="sh-file-note" id="sh-file-name"></span>
               </div>
               <div class="sh-list" id="sh-list"></div>
-              <div class="panel-body" style="border-top:1px solid #eef1f6">
+              <div class="panel-body" style="border-top:1px solid #f3f2f1">
                 <div class="help" style="margin-top:0">
                   칸을 눌러 <b>엑셀처럼 바로 적으면 즉시 저장</b>됩니다. <b>Tab</b>으로 다음 칸, <b>Enter</b>로 다음 줄로 넘어가요. 운행이 늘면 <b>＋ 운행 추가</b>, 순서는 <b>▲▼</b>나 <b>🕒 시간순 정렬</b>로 맞춥니다.<br>
                   원생 칸은 <b>이름을 그대로 적으면</b> 됩니다. <b>쉼표(,)</b>나 띄어쓰기로 여러 명을 적으면 한 명씩 나뉘어 저장되고, 명단에 있는 이름은 자동으로 그 관원과 연결됩니다. 명단에 없는 이름도 그대로 적으면 돼요.<br>
@@ -3116,7 +3116,7 @@ setTimeout(function () {
               <button class="pchip" data-cpfilter="ended" id="cpf-ended">⏹️ 종료</button>
             </div>
             <div class="cp-list" id="cp-list"></div>
-            <div class="panel-body" style="border-top:1px solid #eef1f6">
+            <div class="panel-body" style="border-top:1px solid #f3f2f1">
               <div class="help" style="margin-top:0">
                 표에서 <b>이름·쿠폰종류·날짜</b>를 바로 고칠 수 있고, <b>미사용 / 사용 / 종료</b>를 누르면 그 자리에서 저장됩니다. <b>사용</b>으로 바꾸면 사용한 날짜가 함께 기록되고, 사용기한 끝이 지난 미사용 쿠폰에는 <b>기간만료</b> 배지가 붙습니다.
               </div>
@@ -3168,7 +3168,7 @@ setTimeout(function () {
                 </div>
               </div>
               <div class="cs-list" id="cs-list"></div>
-              <div class="panel-body" style="border-top:1px solid #eef1f6">
+              <div class="panel-body" style="border-top:1px solid #f3f2f1">
                 <div class="help" style="margin-top:0">
                   관원 이름·초성을 <b>검색</b>해 관원을 고르고 <b>날짜·방식·내용</b>을 적어 저장하면 그 아이 기록으로 계속 쌓입니다.
                   <b>관원별 보기</b>로 한 아이의 기록만 모아 볼 수 있고, 각 기록에서 <b>수정·삭제</b>할 수 있어요.<br>
@@ -3222,7 +3222,7 @@ setTimeout(function () {
                 <tbody id="pz-table"></tbody>
               </table>
             </div>
-            <div class="panel-body" style="border-top:1px solid #eef1f6">
+            <div class="panel-body" style="border-top:1px solid #f3f2f1">
               <div class="help" style="margin-top:0">
                 휴관생은 <b>출석 키오스크(바코드·키패드·이름검색)·오늘 미등원 집계·월간 출석부·원비 예상액·승급심사·단체문자 전체 선택</b>에서 저절로 빠집니다.
                 누적 출석·띠 정보는 지우지 않고 그대로 보관되므로, <b>🔄 재원 복귀</b>를 누르면 바로 이어집니다.<br>
@@ -8387,7 +8387,7 @@ setTimeout(function () {
     openModal({
       title: list.length + '명을 한꺼번에 승급 처리할까요?',
       sub: '각 관원의 다음 띠로 넘어가고, 누적 출석이 0으로 초기화됩니다.',
-      body: '<ul style="margin:0;padding-left:18px;font-size:12.5px;line-height:1.9;color:#344054">' + lines + '</ul>',
+      body: '<ul style="margin:0;padding-left:18px;font-size:12.5px;line-height:1.9;color:#4a433e">' + lines + '</ul>',
       actions: [
         { label: '취소', value: false, kind: 'btn-ghost' },
         { label: list.length + '명 승급', value: true, kind: 'btn-primary' }
@@ -8458,9 +8458,9 @@ setTimeout(function () {
       return '<tr>' +
         '<td><input type="checkbox" class="ck" data-check="' + esc(s.id) + '"' + (sel[s.id] ? ' checked' : '') + ' aria-label="' + esc(s.name) + ' 선택"></td>' +
         '<td><div class="nm">' + esc(s.name) + '</div><div class="sub">' + esc(studentLabel(s)) + '</div></td>' +
-        '<td style="white-space:nowrap">' + beltSwatchHtml(s.belt) + ' <span class="sub" style="font-size:12px;color:#344054;font-weight:800;white-space:nowrap">' + esc(s.belt || '미지정') + '</span>' +
+        '<td style="white-space:nowrap">' + beltSwatchHtml(s.belt) + ' <span class="sub" style="font-size:12px;color:#4a433e;font-weight:800;white-space:nowrap">' + esc(s.belt || '미지정') + '</span>' +
         (grade ? '<span class="grade-chip">' + esc(grade) + '</span>' : '') + '</td>' +
-        '<td>' + (st.next ? '<span class="sub" style="font-size:12px;color:#344054">' + esc(st.next) + (beltGrade(st.next) ? ' · ' + esc(beltGrade(st.next)) : '') + '</span>' : '<span class="chip">-</span>') + '</td>' +
+        '<td>' + (st.next ? '<span class="sub" style="font-size:12px;color:#4a433e">' + esc(st.next) + (beltGrade(st.next) ? ' · ' + esc(beltGrade(st.next)) : '') + '</span>' : '<span class="chip">-</span>') + '</td>' +
         '<td>' + statusChip + expected + '</td>' +
         '<td style="white-space:nowrap">' +
         (st.target ? '<button class="btn btn-sm" data-exam="' + esc(s.id) + '">안내</button> ' : '') +
@@ -8866,7 +8866,7 @@ setTimeout(function () {
     if (visPublic('beltSystem')) {
       var chips = belts().map(function (b) {
         return '<span class="ki-chip">' + beltSwatchHtml(b.name) + esc(b.name) +
-          (b.grade ? ' <em style="font-style:normal;color:#98a2b3;font-weight:800">' + esc(b.grade) + '</em>' : '') + '</span>';
+          (b.grade ? ' <em style="font-style:normal;color:#aba5a0;font-weight:800">' + esc(b.grade) + '</em>' : '') + '</span>';
       }).join('');
       parts.push('<div class="ki"><span class="ki-label">급수 체계</span><div class="ki-body">' + chips + '</div></div>');
     }
@@ -11050,7 +11050,7 @@ setTimeout(function () {
       return '<button type="button" class="sy-item' + (s.id === sid ? ' on' : '') + '" data-sy-pick="' + esc(s.id) + '">' +
         '<span class="sy-item-nm">' + esc(s.name) +
         (isPaused(s) ? '<span class="chip pause">🛌 휴관</span>' : '') + '</span>' +
-        '<span class="sub" style="font-size:11px;color:#8a94a6;font-weight:700">' + esc(studentLabel(s)) + '</span></button>';
+        '<span class="sub" style="font-size:11px;color:#9e9792;font-weight:700">' + esc(studentLabel(s)) + '</span></button>';
     }).join('') + '</div>' +
       (list.length > show.length
         ? '<div class="help" style="margin-top:-6px">' + list.length + '명 중 ' + show.length + '명만 보여요 — 더 정확하게 검색해 주세요.</div>'
@@ -13029,7 +13029,7 @@ setTimeout(function () {
         '<td class="nm"><div class="nm-line">' + esc(s.name) + '<span class="chip pause">휴관</span></div>' +
         '<div class="pz-days' + (ready ? ' ready' : '') + '">' + esc(dayTxt) + '</div></td>' +
         '<td class="sub">' + esc(studentLabel(s)) + siblingBadge(s) + '</td>' +
-        '<td>' + beltSwatchHtml(s.belt) + ' <span class="sub" style="font-size:12px;color:#344054;font-weight:800">' + esc(s.belt || '미지정') + '</span>' +
+        '<td>' + beltSwatchHtml(s.belt) + ' <span class="sub" style="font-size:12px;color:#4a433e;font-weight:800">' + esc(s.belt || '미지정') + '</span>' +
         (grade ? '<span class="grade-chip">' + esc(grade) + '</span>' : '') + '</td>' +
         '<td class="sub">' + phonesCellHtml(s) + '</td>' +
         '<td><input class="input mini" type="date" data-pzdate="' + esc(s.id) + '" value="' + esc(pausedDateOf(s)) + '" aria-label="' + esc(s.name + ' 휴관일') + '"></td>' +
